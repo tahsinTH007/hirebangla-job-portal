@@ -1,63 +1,63 @@
-# ========================
-# Node & Package Managers
-# ========================
+################################
+# Node Modules (ALL SERVICES + ROOT)
+################################
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+**/node_modules/
 
-# ========================
-# Environment Variables
-# ========================
+################################
+# Environment Variables (ALL SERVICES)
+################################
 .env
+**/.env
 .env.*
+**/.env.*
 !.env.example
+!**/.env.example
 
-# ========================
-# Next.js (Frontend)
-# ========================
+################################
+# Next.js Frontend
+################################
 .next/
 out/
+.vercel/
+next-env.d.ts
+
+################################
+# Build Outputs (Frontend & Backend)
+################################
 build/
 dist/
-.vercel/
-.next-env.d.ts
+services/**/build/
+services/**/dist/
 
-# ========================
+################################
 # TypeScript
-# ========================
+################################
 *.tsbuildinfo
 
-# ========================
-# Backend Builds
-# ========================
-services/**/dist/
-services/**/build/
-
-# ========================
+################################
 # Logs
-# ========================
+################################
 logs/
 *.log
 
-# ========================
-# OS / Editor
-# ========================
+################################
+# Coverage & Testing
+################################
+coverage/
+.nyc_output/
+
+################################
+# Cache
+################################
+.cache/
+.eslintcache
+
+################################
+# OS / Editor Files
+################################
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
 *.swp
-
-# ========================
-# Coverage & Testing
-# ========================
-coverage/
-.nyc_output/
-
-# ========================
-# Cache
-# ========================
-.cache/
-.eslintcache
